@@ -1,0 +1,64 @@
+
+# TCS Products and Projects
+
+Halaman ini memuat katalog produk dan proyek dalam ekosistem The Choco Studios.
+
+TCS membedakan produk yang telah tersedia dari proyek yang masih dikembangkan atau belum diumumkan ketersediaannya.
+
+## 1. Choco AI
+
+Choco AI merupakan asisten kecerdasan buatan yang menjadi representasi digital The Choco Studios.
+
+Website: https://choco-ai-independent-seven.vercel.app/
+
+Dokumentasi: [Choco AI](Choco-AI)
+
+## 2. Choco AI Help Center
+
+Pusat informasi dan bantuan pengguna TCS yang dilengkapi asisten AI bernama Sara.
+
+Website: https://choco-ai-help-center.netlify.app/
+
+Dokumentasi: [Choco AI Help Center](Choco-AI-Help-Center)
+
+## 3. TCS UMKM Stock & Sales Tracker
+
+Aplikasi desktop Windows yang dirancang untuk membantu pelaku usaha mengelola persediaan dan aktivitas penjualan.
+
+Dokumentasi: [TCS UMKM Stock & Sales Tracker](TCS-UMKM-Stock-and-Sales-Tracker)
+
+## 4. KasirKita
+
+Proyek aplikasi kasir yang pernah dikembangkan dalam ekosistem TCS.
+
+Status dan ketersediaan perlu diperiksa sebelum dianggap sebagai produk aktif.
+
+## 5. Chocobot Guardian
+
+Proyek yang berkaitan dengan pengembangan sistem perlindungan penggunaan teknologi.
+
+Status penjualan belum diumumkan.
+
+## 6. Privacy Guardian
+
+Proyek yang berorientasi pada perlindungan privasi digital.
+
+Status penjualan belum diumumkan.
+
+## 7. ChocoScan
+
+Proyek aplikasi dalam ekosistem TCS.
+
+Informasi fitur dan ketersediaannya perlu dikonfirmasi melalui informasi resmi produk.
+
+## Catatan Ketersediaan
+
+Tidak semua proyek yang tercantum merupakan produk yang sudah tersedia untuk dibeli.
+
+Informasi harga, lisensi, dan distribusi harus mengikuti pengumuman resmi masing-masing produk.
+
+## Dokumentasi Lainnya
+
+- [Home](Home)
+- [About The Choco Studios](About-The-Choco-Studios)
+- [Contact and Support](Contact-and-Support)
