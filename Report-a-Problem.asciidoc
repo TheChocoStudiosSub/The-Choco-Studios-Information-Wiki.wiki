@@ -1,0 +1,59 @@
+
+# Report a Problem
+
+Halaman ini menjelaskan cara menyampaikan laporan terkait produk, layanan, maupun dokumentasi The Choco Studios.
+
+## 1. Bug Report
+
+Gunakan laporan bug apabila menemukan:
+
+- Aplikasi tidak dapat dibuka.
+- Fitur tidak berfungsi.
+- Kesalahan tampilan.
+- Kesalahan perhitungan.
+- Gangguan layanan.
+- Kesalahan proses penggunaan.
+
+Informasi yang perlu disertakan:
+
+- Nama produk.
+- Versi aplikasi.
+- Sistem operasi.
+- Uraian masalah.
+- Langkah untuk mengulangi masalah.
+- Hasil yang diharapkan.
+- Bukti pendukung.
+
+## 2. Feature Request
+
+Gunakan usulan fitur untuk menyampaikan:
+
+- Fitur baru.
+- Peningkatan pengalaman pengguna.
+- Peningkatan keamanan.
+- Integrasi layanan.
+- Perubahan alur kerja.
+
+Setiap usulan akan ditinjau dan tidak otomatis menjadi komitmen pengembangan.
+
+## 3. Documentation Correction
+
+Gunakan laporan koreksi apabila menemukan:
+
+- Informasi tidak akurat.
+- Tautan rusak.
+- Panduan kedaluwarsa.
+- Kesalahan penulisan.
+- Informasi yang belum tersedia.
+
+## 4. Keamanan
+
+Jangan melaporkan kerentanan yang belum diperbaiki melalui issue publik.
+
+Gunakan email privat:
+
+thechocostudio@gmail.com
+
+## 5. Ketentuan
+
+Laporan harus disampaikan secara jelas dan tidak memuat informasi rahasia atau data pribadi yang tidak diperlukan.
