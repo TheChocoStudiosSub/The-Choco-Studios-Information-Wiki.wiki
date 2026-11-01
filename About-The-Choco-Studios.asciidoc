@@ -1,0 +1,55 @@
+
+# About The Choco Studios
+
+## 1. Profil
+
+The Choco Studios (TCS) merupakan brand kreatif independen yang dikembangkan oleh Hasby Prasetya Saprudin.
+
+TCS menjadi identitas pengembangan dan publikasi berbagai proyek digital, aplikasi, perangkat lunak, serta layanan teknologi.
+
+TCS merupakan brand personal independen dan bukan pernyataan bahwa TCS merupakan badan hukum atau perusahaan berbadan usaha.
+
+## 2. Visi
+
+Membangun ekosistem produk digital yang bermanfaat, mudah digunakan, dapat dipercaya, dan mampu berkembang mengikuti kebutuhan teknologi.
+
+## 3. Misi
+
+- Mengembangkan aplikasi yang menyelesaikan kebutuhan nyata.
+- Mengutamakan pengalaman dan kepuasan pengguna.
+- Memperhatikan privasi dan keamanan informasi.
+- Menyediakan dokumentasi yang jelas.
+- Melakukan pemeliharaan dan peningkatan produk.
+- Memperluas jangkauan produk secara bertahap.
+
+## 4. Prinsip Pengembangan
+
+### User Experience
+
+Setiap produk dikembangkan dengan mempertimbangkan kemudahan penggunaan, aksesibilitas, dan kebutuhan pengguna.
+
+### Privacy
+
+Informasi pengguna harus diperlakukan secara bertanggung jawab.
+
+### Transparency
+
+Informasi mengenai fitur, harga, keterbatasan, dan status produk harus disampaikan secara jelas.
+
+### Continuous Improvement
+
+Produk dan dokumentasi dapat diperbarui berdasarkan evaluasi dan kebutuhan pengguna.
+
+## 5. Identitas
+
+Nama: The Choco Studios
+
+Pendiri dan pengembang: Hasby Prasetya Saprudin
+
+Email: thechocostudio@gmail.com
+
+Website: https://the-choco-studio-information.netlify.app/
+
+## 6. Dokumentasi
+
+Kunjungi [Home](Home) untuk melihat seluruh dokumentasi TCS.
