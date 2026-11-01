@@ -1,0 +1,59 @@
+
+# TCS UMKM Stock & Sales Tracker
+
+## 1. Deskripsi
+
+TCS UMKM Stock & Sales Tracker merupakan aplikasi desktop Windows yang dirancang untuk membantu pelaku usaha kecil mengelola persediaan dan aktivitas penjualan.
+
+Aplikasi ini dikembangkan sebagai perangkat bantu operasional usaha.
+
+## 2. Tujuan Pengembangan
+
+- Membantu pencatatan stok.
+- Membantu pencatatan transaksi penjualan.
+- Mempermudah pemantauan persediaan.
+- Membantu pengelolaan informasi usaha.
+- Menyediakan akses terhadap data operasional melalui aplikasi desktop.
+
+## 3. Edisi Basic
+
+Edisi Basic dirancang untuk penggunaan mandiri pada perangkat Windows.
+
+Penyimpanan data pada edisi ini menggunakan pendekatan lokal sesuai rancangan produk.
+
+Pengguna disarankan melakukan pencadangan secara berkala.
+
+## 4. Penyimpanan Data
+
+Pengguna perlu memahami bahwa penyimpanan lokal berbeda dengan penyimpanan cloud.
+
+Data lokal tidak otomatis tersedia pada perangkat lain apabila tidak terdapat mekanisme sinkronisasi.
+
+Pengguna bertanggung jawab menjaga keamanan perangkat dan cadangan data.
+
+## 5. Distribusi
+
+Paket distribusi ditujukan untuk memuat aplikasi Windows beserta README atau petunjuk penggunaan.
+
+Pembelian dan distribusi mengikuti kanal penjualan resmi TCS.
+
+## 6. Harga dan Ketersediaan
+
+Harga dan ketersediaan mengikuti penawaran aktif pada kanal penjualan resmi.
+
+Informasi harga yang pernah direncanakan tidak otomatis menjadi harga transaksi saat ini.
+
+## 7. Dukungan
+
+Untuk mendapatkan bantuan, kunjungi:
+
+https://choco-ai-help-center.netlify.app/
+
+Email: thechocostudio@gmail.com
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Products and Projects](TCS-Products-and-Projects)
+- [Privacy and Security](Privacy-and-Security)
+- [Contact and Support](Contact-and-Support)
