@@ -1,0 +1,53 @@
+
+# Contact and Support
+
+The Choco Studios menyediakan kanal komunikasi untuk pertanyaan, laporan, dan kebutuhan bantuan pengguna.
+
+## 1. Kontak Resmi
+
+Email: thechocostudio@gmail.com
+
+Website TCS: https://the-choco-studio-information.netlify.app/
+
+Choco AI: https://choco-ai-independent-seven.vercel.app/
+
+Help Center: https://choco-ai-help-center.netlify.app/
+
+LinkedIn: https://linkedin.com/in/hasby-prasetya-tcs
+
+## 2. Format Permintaan Bantuan
+
+Untuk mempermudah penanganan laporan, sertakan:
+
+1. Nama produk.
+2. Versi aplikasi jika diketahui.
+3. Sistem operasi atau browser.
+4. Penjelasan kendala.
+5. Langkah yang menyebabkan kendala.
+6. Pesan kesalahan yang muncul.
+7. Bukti pendukung apabila tersedia.
+
+## 3. Informasi yang Tidak Boleh Dikirim
+
+Jangan mengirimkan:
+
+- Kata sandi.
+- OTP.
+- API key.
+- Token.
+- Server key.
+- Informasi kartu pembayaran lengkap.
+- Database pelanggan.
+
+## 4. Pelaporan Keamanan
+
+Laporan kerentanan keamanan harus dikirim melalui kanal privat, bukan issue publik.
+
+Email: thechocostudio@gmail.com
+
+Subjek: Laporan Keamanan TCS.
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Privacy and Security](Privacy-and-Security)
