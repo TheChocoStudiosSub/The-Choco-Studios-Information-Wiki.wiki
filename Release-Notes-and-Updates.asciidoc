@@ -1,0 +1,55 @@
+
+# Release Notes and Updates
+
+Halaman ini digunakan untuk mencatat pembaruan produk dan layanan The Choco Studios.
+
+## 1. Tujuan
+
+Catatan pembaruan membantu pengguna mengetahui perubahan pada produk, termasuk fitur baru, perbaikan, dan perubahan kompatibilitas.
+
+## 2. Informasi Rilis
+
+Setiap catatan rilis sebaiknya memuat:
+
+- Nama produk.
+- Nomor versi.
+- Tanggal rilis.
+- Fitur baru.
+- Perbaikan bug.
+- Perubahan kompatibilitas.
+- Masalah yang masih diketahui.
+- Tautan distribusi resmi.
+
+## 3. Template Catatan Rilis
+
+### [Nama Produk] - [Versi]
+
+Tanggal: [Tanggal]
+
+Status: [Stabil / Beta / Pratinjau]
+
+#### Fitur Baru
+- 
+
+#### Perbaikan
+- 
+
+#### Perubahan
+- 
+
+#### Masalah yang Diketahui
+- 
+
+#### Informasi Tambahan
+- 
+
+## 4. Ketentuan
+
+Build internal tidak otomatis merupakan rilis publik.
+
+Informasi versi harus mengikuti versi yang benar-benar didistribusikan kepada pengguna.
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Products and Projects](TCS-Products-and-Projects)
