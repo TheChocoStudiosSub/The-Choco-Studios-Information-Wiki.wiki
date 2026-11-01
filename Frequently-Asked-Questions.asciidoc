@@ -1,0 +1,50 @@
+
+# Frequently Asked Questions
+
+## Tentang TCS
+
+### Apa itu The Choco Studios?
+
+The Choco Studios merupakan brand kreatif independen yang dikembangkan oleh Hasby Prasetya Saprudin.
+
+### Apakah TCS merupakan perusahaan?
+
+TCS merupakan brand kreatif independen, bukan pernyataan badan hukum atau perusahaan berbadan usaha.
+
+## Tentang Produk
+
+### Apa itu Choco AI?
+
+Choco AI merupakan asisten AI yang menjadi representasi digital TCS.
+
+### Siapa Sara?
+
+Sara merupakan asisten AI yang digunakan pada Choco AI Help Center.
+
+### Apakah semua proyek TCS sudah tersedia?
+
+Tidak. Sebagian proyek masih dalam pengembangan atau belum diumumkan ketersediaannya.
+
+### Di mana saya mendapatkan aplikasi TCS?
+
+Gunakan kanal distribusi resmi yang diumumkan untuk masing-masing produk.
+
+## Bantuan
+
+### Di mana saya dapat memperoleh bantuan?
+
+Kunjungi https://choco-ai-help-center.netlify.app/
+
+### Bagaimana cara melaporkan bug?
+
+Gunakan halaman Issues pada repositori Wiki untuk laporan dokumentasi atau kanal bantuan produk untuk masalah aplikasi.
+
+### Bagaimana cara menghubungi TCS?
+
+Melalui email thechocostudio@gmail.com.
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Products and Projects](TCS-Products-and-Projects)
+- [Contact and Support](Contact-and-Support)
