@@ -1,0 +1,42 @@
+
+# Choco AI Help Center
+
+## 1. Tentang Help Center
+
+Choco AI Help Center merupakan pusat informasi dan bantuan pengguna dalam ekosistem The Choco Studios.
+
+Website resmi: https://choco-ai-help-center.netlify.app/
+
+Help Center bertujuan menyediakan panduan, informasi produk, dan bantuan terkait kendala penggunaan.
+
+## 2. Sara AI
+
+Sara merupakan asisten kecerdasan buatan yang digunakan dalam Help Center TCS.
+
+Sara memiliki peran membantu pengguna menemukan informasi dan memahami panduan yang tersedia.
+
+### Perbedaan Choco AI dan Sara
+
+| Asisten | Fungsi |
+|---|---|
+| Choco AI | Asisten AI yang menjadi representasi digital TCS |
+| Sara | Asisten AI yang berfokus pada bantuan dan informasi pengguna |
+
+## 3. Cara Memperoleh Bantuan
+
+1. Kunjungi website Help Center.
+2. Cari panduan yang relevan.
+3. Gunakan Sara untuk membantu menemukan informasi.
+4. Apabila kendala belum terselesaikan, hubungi TCS melalui email.
+
+## 4. Kontak
+
+Email: thechocostudio@gmail.com
+
+Website: https://choco-ai-help-center.netlify.app/
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Choco AI](Choco-AI)
+- [Contact and Support](Contact-and-Support)
