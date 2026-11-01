@@ -1,0 +1,55 @@
+
+# Choco AI
+
+## 1. Tentang Choco AI
+
+Choco AI merupakan asisten kecerdasan buatan yang menjadi representasi digital The Choco Studios.
+
+Choco AI dirancang untuk membantu pengguna memperoleh informasi, berdiskusi, menganalisis pertanyaan, serta menjalankan fungsi bantuan berbasis kecerdasan buatan.
+
+Website resmi: https://choco-ai-independent-seven.vercel.app/
+
+## 2. Mode Penggunaan
+
+Antarmuka Choco AI menggunakan penamaan mode berikut:
+
+| Mode | Nama |
+|---|---|
+| Standar | Choco V-1 |
+| Penalaran | Choco V-630x |
+| Analisis gambar | Choco V-162b |
+
+Nama tersebut merupakan label mode pada produk, bukan pernyataan mengenai nama penyedia model AI.
+
+Ketersediaan mode dapat berubah mengikuti versi layanan.
+
+## 3. Panduan Penggunaan
+
+1. Buka website Choco AI.
+2. Masukkan pertanyaan atau instruksi.
+3. Berikan konteks yang cukup.
+4. Periksa kembali informasi penting yang diberikan.
+5. Jangan memasukkan informasi rahasia seperti kata sandi, OTP, token, atau API key.
+
+## 4. Keterbatasan
+
+- AI dapat memberikan informasi yang keliru.
+- Jawaban dapat tidak lengkap atau tidak mutakhir.
+- Kemampuan analisis gambar bergantung pada ketersediaan fitur.
+- Jawaban AI tidak menggantikan tenaga profesional dalam keputusan berisiko tinggi.
+
+## 5. Privasi
+
+Pengguna disarankan tidak memasukkan informasi rahasia atau data pribadi yang tidak diperlukan dalam percakapan.
+
+## 6. Bantuan
+
+Untuk mendapatkan informasi dan panduan, kunjungi:
+
+https://choco-ai-help-center.netlify.app/
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Products and Projects](TCS-Products-and-Projects)
+- [Choco AI Help Center](Choco-AI-Help-Center)
