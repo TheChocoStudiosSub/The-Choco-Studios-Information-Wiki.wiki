@@ -1,0 +1,56 @@
+
+# Privacy and Security
+
+## 1. Komitmen Privasi
+
+The Choco Studios memperhatikan privasi dan keamanan sebagai bagian dari pengembangan produk digital.
+
+TCS berupaya menyediakan informasi yang jelas mengenai penggunaan produk dan pengelolaan data.
+
+Pernyataan ini bukan sertifikasi keamanan atau jaminan bahwa seluruh produk bebas dari kerentanan.
+
+## 2. Informasi Sensitif
+
+Pengguna tidak diperkenankan membagikan informasi berikut melalui kanal publik:
+
+- Kata sandi.
+- Kode OTP.
+- API key.
+- Server key.
+- Client secret.
+- Token akses.
+- Informasi pembayaran lengkap.
+- Database pelanggan.
+- Dokumen identitas pribadi.
+
+## 3. Keamanan Pengguna
+
+Pengguna disarankan:
+
+- Menggunakan kata sandi yang kuat.
+- Tidak membagikan kredensial.
+- Menggunakan perangkat yang terlindungi.
+- Memperbarui aplikasi apabila pembaruan tersedia.
+- Menyimpan cadangan data penting.
+
+## 4. Pelaporan Kerentanan
+
+Apabila menemukan dugaan kerentanan keamanan, jangan mempublikasikannya melalui issue publik.
+
+Hubungi:
+
+thechocostudio@gmail.com
+
+Subjek email: Laporan Keamanan TCS.
+
+## 5. Catatan
+
+Kebijakan privasi yang lebih spesifik dapat berbeda menurut produk dan layanan.
+
+Pengguna harus merujuk pada kebijakan resmi produk yang digunakan.
+
+## Halaman Terkait
+
+- [Home](Home)
+- [Terms and Conditions](Terms-and-Conditions)
+- [Contact and Support](Contact-and-Support)
