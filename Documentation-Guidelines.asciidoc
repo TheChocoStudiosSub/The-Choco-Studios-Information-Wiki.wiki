@@ -1,0 +1,58 @@
+
+# Documentation Guidelines
+
+## 1. Tujuan
+
+Halaman ini menetapkan standar dokumentasi Wiki The Choco Studios agar seluruh informasi konsisten, jelas, dan dapat dipertanggungjawabkan.
+
+## 2. Standar Penulisan
+
+- Gunakan bahasa Indonesia yang profesional dan mudah dipahami.
+- Gunakan nama produk secara konsisten.
+- Hindari klaim yang belum diverifikasi.
+- Jangan menyatakan fitur tersedia jika belum dirilis.
+- Jangan memasukkan informasi internal yang bersifat rahasia.
+- Cantumkan tanggal pembaruan apabila informasi berubah.
+
+## 3. Status Informasi
+
+| Status | Makna |
+|---|---|
+| Terkonfirmasi | Informasi sudah diverifikasi |
+| Dalam Pengembangan | Sedang dikerjakan |
+| Direncanakan | Masih berupa rencana |
+| Ditangguhkan | Dihentikan sementara |
+| Dihentikan | Tidak lagi dikembangkan |
+| Perlu Verifikasi | Informasi belum dapat dipastikan |
+
+## 4. Standar Halaman Produk
+
+Setiap halaman produk sebaiknya menjelaskan:
+
+- Deskripsi produk.
+- Tujuan penggunaan.
+- Fitur yang tersedia.
+- Persyaratan sistem.
+- Status produk.
+- Cara memperoleh produk.
+- Informasi data dan privasi.
+- Keterbatasan.
+- Informasi dukungan.
+
+## 5. Pemeliharaan
+
+Dokumentasi harus diperbarui apabila terjadi:
+
+- Peluncuran produk baru.
+- Perubahan fitur.
+- Perubahan harga.
+- Perubahan kebijakan.
+- Perubahan alamat layanan.
+- Perbaikan informasi yang salah.
+- Penghentian produk atau layanan.
+
+## 6. Akurasi
+
+Apabila suatu informasi belum dapat dipastikan, informasi tersebut harus ditandai sebagai perlu verifikasi.
+
+Dokumentasi tidak boleh digunakan untuk membuat klaim yang belum didukung kondisi aktual produk.
