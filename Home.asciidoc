@@ -1,4 +1,3 @@
-
 # The Choco Studios Documentation Center
 
 Selamat datang di pusat dokumentasi resmi **The Choco Studios (TCS)**.
@@ -9,18 +8,54 @@ The Choco Studios merupakan brand kreatif independen yang dikembangkan oleh Hasb
 
 ## Dokumentasi Utama
 
+----
 | Halaman | Deskripsi |
+
+----
+----
 |---|---|
+
+----
+----
 | [About The Choco Studios](About-The-Choco-Studios) | Identitas, visi, misi, dan prinsip TCS |
+
+----
+----
 | [Products and Projects](TCS-Products-and-Projects) | Katalog produk dan proyek TCS |
+
+----
+----
 | [Choco AI](Choco-AI) | Informasi dan panduan Choco AI |
+
+----
+----
 | [Choco AI Help Center](Choco-AI-Help-Center) | Pusat bantuan dan Sara AI |
+
+----
+----
 | [Stock & Sales Tracker](TCS-UMKM-Stock-and-Sales-Tracker) | Dokumentasi aplikasi pengelolaan usaha |
+
+----
+----
 | [Privacy and Security](Privacy-and-Security) | Informasi privasi dan keamanan |
+
+----
+----
 | [Terms and Conditions](Terms-and-Conditions) | Ketentuan umum penggunaan |
+
+----
+----
 | [FAQ](Frequently-Asked-Questions) | Pertanyaan yang sering diajukan |
+
+----
+----
 | [Updates](Release-Notes-and-Updates) | Informasi pembaruan produk |
+
+----
+----
 | [Contact](Contact-and-Support) | Informasi kontak dan dukungan |
+
+----
 
 ## Situs Resmi
 
